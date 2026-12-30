@@ -6,7 +6,7 @@ const Home = () => {
     const [categories, setCategories] = useState([]);
 
     useEffect(() => {
-        fetch('https://code-ideology-server.vercel.app/courses-categories')
+        fetch('https://code-ideology-server-alpha.vercel.app/courses-categories')
             .then(res => res.json())
             .then(data => setCategories(data));
     }, [])
